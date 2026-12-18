@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFF7E8">
+<title>霍兰德职业兴趣测评</title>
+<meta name="description" content="基于霍兰德职业兴趣理论（RIASEC）的 60 题测评：作答后立即获得六维得分、六边形画像与专业职业建议，可下载 PDF 报告。">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="index">
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="20" height="20"><path d="M16 3 27 9.6v12.8L16 29 5 22.4V9.6Z" fill="none" stroke="#1D1B3A" stroke-width="2.6" stroke-linejoin="round"/><path d="M16 10.4 21.6 20H10.4Z" fill="#1D1B3A"/></svg>
+      </span>
+      <span class="brand-text"><b>霍兰德职业兴趣测评</b><i>RIASEC Career Inventory</i></span>
+    </a>
+    <nav class="mainnav" aria-label="主导航">
+      <a href="index.html" class="active">首页</a>
+      <a href="test.html">开始测评</a>
+    </nav>
+    <div class="topbar-right">
+      <a class="btn btn--primary btn--sm" href="test.html">开始测评</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <!-- 顶部提示：本地保存 -->
+    <div id="storage-warn" class="flash flash-warn" style="margin-top:16px" hidden>
+      当前浏览器无法保存记录（可能处于隐私模式）。你仍可完成测评并下载 PDF，但刷新后记录不会保留。
+    </div>
+
+    <section class="hero">
+      <h1>用 10 分钟，看清你的<em>职业兴趣轮廓</em></h1>
+      <p class="lede">基于霍兰德职业兴趣理论（RIASEC）的 60 题测评。</p>
+      <div class="riasec-strip">
+        <span style="background:#2E7D6F;color:#FFFFFF">R · 现实型</span>
+        <span style="background:#2F5597;color:#FFFFFF">I · 研究型</span>
+        <span style="background:#B5487A;color:#FFFFFF">A · 艺术型</span>
+        <span style="background:#C98A2B;color:#1D1B3A">S · 社会型</span>
+        <span style="background:#B5462F;color:#FFFFFF">E · 企业型</span>
+        <span style="background:#4F6B8A;color:#FFFFFF">C · 常规型</span>
+      </div>
+      <div class="cta">
+        <a class="btn btn--primary btn--lg" href="test.html">开始测评</a>
+        <a class="btn btn--lg btn--ghost" href="#my-results">查看我的记录</a>
+      </div>
+    </section>
+
+    <!-- 上次结果：有记录时显示 -->
+    <section class="sticker" id="last-result" hidden style="margin-bottom:24px"></section>
+
+    <!-- 我的测评记录 -->
+    <section class="sticker" id="my-results"></section>
+
+    <p class="muted" style="font-size:var(--fs-xs);line-height:1.9;margin-top:24px;max-width:42em">
+      本页所有作答与结果只保存在<strong>你当前设备的浏览器</strong>。
+    </p>
+
+    <div class="btn-row" style="margin-top:16px" id="import-area">
+      <button class="btn btn--sm btn--ghost" type="button" id="btn-import">导入结果文件</button>
+      <input type="file" id="import-file" accept=".json,application/json" hidden>
+      <span class="note" style="font-size:var(--fs-xs);color:var(--ink-2)">导入之前导出的 .json 记录文件</span>
+    </div>
+
+  </div>
+</main>
+
+<footer class="sitefoot">
+  <div class="wrap">康桥留学辅导处国际项目组</div>
+</footer>
+
+<script src="assets/holland.js"></script>
+<script src="assets/report.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
