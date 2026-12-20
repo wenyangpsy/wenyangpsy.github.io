@@ -14,7 +14,7 @@ window.HOLLAND_CONFIG = {
        'https://holland-tencent.你的名字.workers.dev'
        填好后点「提交并查看结果」时就会把成绩写入腾讯智能表。
        留空则页面能正常答题看报告，但提交时会提示「未配置」。 */
-    endpoint: '',
+    endpoint: 'https://holland-tencent.wenyangpsy.workers.dev',
 
     /* 可选：如果 worker.js 里设置了 AUTH_TOKEN，这里填同一个值。
        不设就留空。 */
